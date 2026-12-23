@@ -1,0 +1,13 @@
+# 已验证版本：Python 3.10.11、torch 2.8.0+cpu、torchvision 0.23.0+cpu、
+# ultralytics 8.3.202、opencv-python 4.12.0、numpy 2.2.6。
+# 当前工作区根目录 .venv 通过 --system-site-packages 复用这些本机已有包，
+# 本次没有联网安装新依赖；在新机器上可自行创建本地 venv 后安装以下依赖。
+torch>=2.0
+torchvision>=0.15
+ultralytics>=8.3.0
+opencv-python>=4.8
+numpy>=1.26
+matplotlib>=3.7
+scipy>=1.10
+pandas>=2.0
+Pillow>=10

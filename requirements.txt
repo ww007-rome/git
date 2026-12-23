@@ -1,0 +1,3 @@
+# 完整安装两个项目的依赖。只运行服务台时，仅需安装 projects/ai-service-desk/requirements.txt。
+-r projects/ai-service-desk/requirements.txt
+-r projects/crack-detector/requirements.txt

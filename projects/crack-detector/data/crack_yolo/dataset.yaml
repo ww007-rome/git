@@ -1,0 +1,7 @@
+# 自动生成；train.py 会把 path 解析成当前机器的绝对路径。
+path: .
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: crack

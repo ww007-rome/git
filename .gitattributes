@@ -1,0 +1,11 @@
+# Keep Windows launchers usable even if core.autocrlf differs on another machine.
+* text=auto
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Binary artifacts: do not normalize or diff as text.
+*.pt binary
+*.jpg binary
+*.jpeg binary
+*.png binary

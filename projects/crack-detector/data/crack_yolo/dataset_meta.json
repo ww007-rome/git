@@ -1,0 +1,2947 @@
+{
+  "image_size": 640,
+  "class_names": [
+    "crack"
+  ],
+  "splits": {
+    "train": {
+      "count": 160,
+      "with_crack": 139,
+      "negative_images": 21,
+      "cracks": 139,
+      "seed": 203143,
+      "materials": {
+        "brushed_metal": 49,
+        "ceramic": 30,
+        "concrete": 28,
+        "dark_screen": 13,
+        "painted_metal": 40
+      },
+      "samples": [
+        {
+          "name": "train_0001",
+          "boxes": 1,
+          "material": "ceramic",
+          "has_crack": true,
+          "bbox_xyxy": [
+            264,
+            203,
+            522,
+            390
+          ],
+          "max_stroke_px": 5.05
+        },
+        {
+          "name": "train_0002",
+          "boxes": 1,
+          "material": "concrete",
+          "has_crack": true,
+          "bbox_xyxy": [
+            394,
+            384,
+            591,
+            468
+          ],
+          "max_stroke_px": 6.01
+        },
+        {
+          "name": "train_0003",
+          "boxes": 0,
+          "material": "concrete",
+          "has_crack": false
+        },
+        {
+          "name": "train_0004",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            137,
+            175,
+            437,
+            262
+          ],
+          "max_stroke_px": 5.31
+        },
+        {
+          "name": "train_0005",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            132,
+            85,
+            285,
+            386
+          ],
+          "max_stroke_px": 4.54
+        },
+        {
+          "name": "train_0006",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            198,
+            76,
+            372,
+            256
+          ],
+          "max_stroke_px": 6.02
+        },
+        {
+          "name": "train_0007",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            57,
+            161,
+            221,
+            427
+          ],
+          "max_stroke_px": 3.48
+        },
+        {
+          "name": "train_0008",
+          "boxes": 1,
+          "material": "concrete",
+          "has_crack": true,
+          "bbox_xyxy": [
+            423,
+            170,
+            517,
+            349
+          ],
+          "max_stroke_px": 4.99
+        },
+        {
+          "name": "train_0009",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            192,
+            110,
+            416,
+            245
+          ],
+          "max_stroke_px": 6.08
+        },
+        {
+          "name": "train_0010",
+          "boxes": 1,
+          "material": "concrete",
+          "has_crack": true,
+          "bbox_xyxy": [
+            371,
+            183,
+            617,
+            258
+          ],
+          "max_stroke_px": 3.32
+        },
+        {
+          "name": "train_0011",
+          "boxes": 1,
+          "material": "concrete",
+          "has_crack": true,
+          "bbox_xyxy": [
+            230,
+            235,
+            536,
+            373
+          ],
+          "max_stroke_px": 5.85
+        },
+        {
+          "name": "train_0012",
+          "boxes": 1,
+          "material": "ceramic",
+          "has_crack": true,
+          "bbox_xyxy": [
+            209,
+            357,
+            420,
+            567
+          ],
+          "max_stroke_px": 4.44
+        },
+        {
+          "name": "train_0013",
+          "boxes": 0,
+          "material": "ceramic",
+          "has_crack": false
+        },
+        {
+          "name": "train_0014",
+          "boxes": 0,
+          "material": "brushed_metal",
+          "has_crack": false
+        },
+        {
+          "name": "train_0015",
+          "boxes": 1,
+          "material": "concrete",
+          "has_crack": true,
+          "bbox_xyxy": [
+            114,
+            405,
+            372,
+            549
+          ],
+          "max_stroke_px": 4.87
+        },
+        {
+          "name": "train_0016",
+          "boxes": 1,
+          "material": "dark_screen",
+          "has_crack": true,
+          "bbox_xyxy": [
+            189,
+            295,
+            342,
+            529
+          ],
+          "max_stroke_px": 4.29
+        },
+        {
+          "name": "train_0017",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            102,
+            169,
+            437,
+            256
+          ],
+          "max_stroke_px": 6.18
+        },
+        {
+          "name": "train_0018",
+          "boxes": 1,
+          "material": "ceramic",
+          "has_crack": true,
+          "bbox_xyxy": [
+            357,
+            161,
+            570,
+            270
+          ],
+          "max_stroke_px": 4.64
+        },
+        {
+          "name": "train_0019",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            280,
+            345,
+            467,
+            511
+          ],
+          "max_stroke_px": 4.6
+        },
+        {
+          "name": "train_0020",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            80,
+            375,
+            279,
+            526
+          ],
+          "max_stroke_px": 4.39
+        },
+        {
+          "name": "train_0021",
+          "boxes": 1,
+          "material": "ceramic",
+          "has_crack": true,
+          "bbox_xyxy": [
+            20,
+            200,
+            290,
+            451
+          ],
+          "max_stroke_px": 5.52
+        },
+        {
+          "name": "train_0022",
+          "boxes": 1,
+          "material": "dark_screen",
+          "has_crack": true,
+          "bbox_xyxy": [
+            120,
+            80,
+            261,
+            296
+          ],
+          "max_stroke_px": 3.73
+        },
+        {
+          "name": "train_0023",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            307,
+            160,
+            351,
+            425
+          ],
+          "max_stroke_px": 6.04
+        },
+        {
+          "name": "train_0024",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            220,
+            314,
+            506,
+            451
+          ],
+          "max_stroke_px": 5.52
+        },
+        {
+          "name": "train_0025",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            273,
+            106,
+            565,
+            300
+          ],
+          "max_stroke_px": 4.91
+        },
+        {
+          "name": "train_0026",
+          "boxes": 0,
+          "material": "dark_screen",
+          "has_crack": false
+        },
+        {
+          "name": "train_0027",
+          "boxes": 0,
+          "material": "concrete",
+          "has_crack": false
+        },
+        {
+          "name": "train_0028",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            387,
+            299,
+            558,
+            520
+          ],
+          "max_stroke_px": 5.69
+        },
+        {
+          "name": "train_0029",
+          "boxes": 1,
+          "material": "concrete",
+          "has_crack": true,
+          "bbox_xyxy": [
+            209,
+            212,
+            378,
+            348
+          ],
+          "max_stroke_px": 4.19
+        },
+        {
+          "name": "train_0030",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            20,
+            83,
+            321,
+            218
+          ],
+          "max_stroke_px": 6.08
+        },
+        {
+          "name": "train_0031",
+          "boxes": 1,
+          "material": "ceramic",
+          "has_crack": true,
+          "bbox_xyxy": [
+            209,
+            402,
+            435,
+            582
+          ],
+          "max_stroke_px": 3.52
+        },
+        {
+          "name": "train_0032",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            42,
+            189,
+            234,
+            352
+          ],
+          "max_stroke_px": 3.87
+        },
+        {
+          "name": "train_0033",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            314,
+            232,
+            435,
+            461
+          ],
+          "max_stroke_px": 3.75
+        },
+        {
+          "name": "train_0034",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            342,
+            33,
+            423,
+            314
+          ],
+          "max_stroke_px": 3.77
+        },
+        {
+          "name": "train_0035",
+          "boxes": 1,
+          "material": "ceramic",
+          "has_crack": true,
+          "bbox_xyxy": [
+            411,
+            163,
+            583,
+            298
+          ],
+          "max_stroke_px": 4.88
+        },
+        {
+          "name": "train_0036",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            384,
+            398,
+            589,
+            497
+          ],
+          "max_stroke_px": 4.73
+        },
+        {
+          "name": "train_0037",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            56,
+            329,
+            303,
+            477
+          ],
+          "max_stroke_px": 3.69
+        },
+        {
+          "name": "train_0038",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            212,
+            74,
+            309,
+            302
+          ],
+          "max_stroke_px": 4.71
+        },
+        {
+          "name": "train_0039",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            89,
+            336,
+            318,
+            450
+          ],
+          "max_stroke_px": 5.9
+        },
+        {
+          "name": "train_0040",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            348,
+            233,
+            490,
+            507
+          ],
+          "max_stroke_px": 3.68
+        },
+        {
+          "name": "train_0041",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            194,
+            280,
+            338,
+            588
+          ],
+          "max_stroke_px": 4.83
+        },
+        {
+          "name": "train_0042",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            141,
+            395,
+            301,
+            586
+          ],
+          "max_stroke_px": 4.17
+        },
+        {
+          "name": "train_0043",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            328,
+            179,
+            560,
+            221
+          ],
+          "max_stroke_px": 4.69
+        },
+        {
+          "name": "train_0044",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            69,
+            47,
+            230,
+            208
+          ],
+          "max_stroke_px": 3.73
+        },
+        {
+          "name": "train_0045",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            126,
+            75,
+            326,
+            212
+          ],
+          "max_stroke_px": 5.97
+        },
+        {
+          "name": "train_0046",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            187,
+            378,
+            322,
+            570
+          ],
+          "max_stroke_px": 4.97
+        },
+        {
+          "name": "train_0047",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            206,
+            257,
+            564,
+            389
+          ],
+          "max_stroke_px": 3.38
+        },
+        {
+          "name": "train_0048",
+          "boxes": 1,
+          "material": "concrete",
+          "has_crack": true,
+          "bbox_xyxy": [
+            84,
+            109,
+            239,
+            284
+          ],
+          "max_stroke_px": 5.59
+        },
+        {
+          "name": "train_0049",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            83,
+            350,
+            235,
+            429
+          ],
+          "max_stroke_px": 5.49
+        },
+        {
+          "name": "train_0050",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            309,
+            318,
+            551,
+            405
+          ],
+          "max_stroke_px": 5.93
+        },
+        {
+          "name": "train_0051",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            283,
+            416,
+            355,
+            585
+          ],
+          "max_stroke_px": 3.67
+        },
+        {
+          "name": "train_0052",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            138,
+            365,
+            275,
+            497
+          ],
+          "max_stroke_px": 3.65
+        },
+        {
+          "name": "train_0053",
+          "boxes": 0,
+          "material": "brushed_metal",
+          "has_crack": false
+        },
+        {
+          "name": "train_0054",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            316,
+            101,
+            534,
+            480
+          ],
+          "max_stroke_px": 4.98
+        },
+        {
+          "name": "train_0055",
+          "boxes": 1,
+          "material": "ceramic",
+          "has_crack": true,
+          "bbox_xyxy": [
+            379,
+            239,
+            580,
+            341
+          ],
+          "max_stroke_px": 6.12
+        },
+        {
+          "name": "train_0056",
+          "boxes": 0,
+          "material": "dark_screen",
+          "has_crack": false
+        },
+        {
+          "name": "train_0057",
+          "boxes": 1,
+          "material": "ceramic",
+          "has_crack": true,
+          "bbox_xyxy": [
+            293,
+            340,
+            465,
+            545
+          ],
+          "max_stroke_px": 5.84
+        },
+        {
+          "name": "train_0058",
+          "boxes": 0,
+          "material": "ceramic",
+          "has_crack": false
+        },
+        {
+          "name": "train_0059",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            396,
+            424,
+            588,
+            588
+          ],
+          "max_stroke_px": 3.88
+        },
+        {
+          "name": "train_0060",
+          "boxes": 1,
+          "material": "dark_screen",
+          "has_crack": true,
+          "bbox_xyxy": [
+            378,
+            59,
+            522,
+            212
+          ],
+          "max_stroke_px": 4.25
+        },
+        {
+          "name": "train_0061",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            162,
+            422,
+            250,
+            619
+          ],
+          "max_stroke_px": 3.28
+        },
+        {
+          "name": "train_0062",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            290,
+            364,
+            558,
+            436
+          ],
+          "max_stroke_px": 5.02
+        },
+        {
+          "name": "train_0063",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            148,
+            404,
+            266,
+            579
+          ],
+          "max_stroke_px": 5.14
+        },
+        {
+          "name": "train_0064",
+          "boxes": 1,
+          "material": "concrete",
+          "has_crack": true,
+          "bbox_xyxy": [
+            156,
+            186,
+            338,
+            372
+          ],
+          "max_stroke_px": 6.08
+        },
+        {
+          "name": "train_0065",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            131,
+            54,
+            313,
+            415
+          ],
+          "max_stroke_px": 3.89
+        },
+        {
+          "name": "train_0066",
+          "boxes": 1,
+          "material": "ceramic",
+          "has_crack": true,
+          "bbox_xyxy": [
+            257,
+            219,
+            432,
+            619
+          ],
+          "max_stroke_px": 4.58
+        },
+        {
+          "name": "train_0067",
+          "boxes": 1,
+          "material": "dark_screen",
+          "has_crack": true,
+          "bbox_xyxy": [
+            256,
+            20,
+            446,
+            300
+          ],
+          "max_stroke_px": 4.41
+        },
+        {
+          "name": "train_0068",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            318,
+            150,
+            570,
+            314
+          ],
+          "max_stroke_px": 5.69
+        },
+        {
+          "name": "train_0069",
+          "boxes": 1,
+          "material": "ceramic",
+          "has_crack": true,
+          "bbox_xyxy": [
+            159,
+            56,
+            299,
+            219
+          ],
+          "max_stroke_px": 3.2
+        },
+        {
+          "name": "train_0070",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            276,
+            67,
+            569,
+            248
+          ],
+          "max_stroke_px": 4.33
+        },
+        {
+          "name": "train_0071",
+          "boxes": 1,
+          "material": "ceramic",
+          "has_crack": true,
+          "bbox_xyxy": [
+            85,
+            260,
+            333,
+            399
+          ],
+          "max_stroke_px": 4.03
+        },
+        {
+          "name": "train_0072",
+          "boxes": 1,
+          "material": "concrete",
+          "has_crack": true,
+          "bbox_xyxy": [
+            198,
+            300,
+            273,
+            586
+          ],
+          "max_stroke_px": 4.59
+        },
+        {
+          "name": "train_0073",
+          "boxes": 1,
+          "material": "concrete",
+          "has_crack": true,
+          "bbox_xyxy": [
+            306,
+            395,
+            430,
+            576
+          ],
+          "max_stroke_px": 5.43
+        },
+        {
+          "name": "train_0074",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            267,
+            95,
+            360,
+            292
+          ],
+          "max_stroke_px": 5.14
+        },
+        {
+          "name": "train_0075",
+          "boxes": 1,
+          "material": "ceramic",
+          "has_crack": true,
+          "bbox_xyxy": [
+            123,
+            263,
+            355,
+            332
+          ],
+          "max_stroke_px": 3.55
+        },
+        {
+          "name": "train_0076",
+          "boxes": 1,
+          "material": "ceramic",
+          "has_crack": true,
+          "bbox_xyxy": [
+            215,
+            138,
+            374,
+            273
+          ],
+          "max_stroke_px": 3.45
+        },
+        {
+          "name": "train_0077",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            185,
+            244,
+            238,
+            432
+          ],
+          "max_stroke_px": 3.42
+        },
+        {
+          "name": "train_0078",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            288,
+            274,
+            554,
+            473
+          ],
+          "max_stroke_px": 6.0
+        },
+        {
+          "name": "train_0079",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            149,
+            397,
+            236,
+            567
+          ],
+          "max_stroke_px": 6.03
+        },
+        {
+          "name": "train_0080",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            332,
+            81,
+            430,
+            205
+          ],
+          "max_stroke_px": 5.66
+        },
+        {
+          "name": "train_0081",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            98,
+            200,
+            403,
+            306
+          ],
+          "max_stroke_px": 5.73
+        },
+        {
+          "name": "train_0082",
+          "boxes": 0,
+          "material": "ceramic",
+          "has_crack": false
+        },
+        {
+          "name": "train_0083",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            175,
+            429,
+            251,
+            570
+          ],
+          "max_stroke_px": 3.98
+        },
+        {
+          "name": "train_0084",
+          "boxes": 1,
+          "material": "ceramic",
+          "has_crack": true,
+          "bbox_xyxy": [
+            397,
+            133,
+            584,
+            210
+          ],
+          "max_stroke_px": 4.93
+        },
+        {
+          "name": "train_0085",
+          "boxes": 1,
+          "material": "concrete",
+          "has_crack": true,
+          "bbox_xyxy": [
+            20,
+            331,
+            244,
+            426
+          ],
+          "max_stroke_px": 4.11
+        },
+        {
+          "name": "train_0086",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            304,
+            242,
+            440,
+            413
+          ],
+          "max_stroke_px": 3.28
+        },
+        {
+          "name": "train_0087",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            369,
+            208,
+            551,
+            288
+          ],
+          "max_stroke_px": 5.97
+        },
+        {
+          "name": "train_0088",
+          "boxes": 1,
+          "material": "dark_screen",
+          "has_crack": true,
+          "bbox_xyxy": [
+            205,
+            273,
+            582,
+            471
+          ],
+          "max_stroke_px": 3.72
+        },
+        {
+          "name": "train_0089",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            242,
+            215,
+            461,
+            502
+          ],
+          "max_stroke_px": 3.97
+        },
+        {
+          "name": "train_0090",
+          "boxes": 1,
+          "material": "concrete",
+          "has_crack": true,
+          "bbox_xyxy": [
+            354,
+            425,
+            569,
+            619
+          ],
+          "max_stroke_px": 3.82
+        },
+        {
+          "name": "train_0091",
+          "boxes": 0,
+          "material": "brushed_metal",
+          "has_crack": false
+        },
+        {
+          "name": "train_0092",
+          "boxes": 1,
+          "material": "ceramic",
+          "has_crack": true,
+          "bbox_xyxy": [
+            147,
+            276,
+            367,
+            364
+          ],
+          "max_stroke_px": 5.82
+        },
+        {
+          "name": "train_0093",
+          "boxes": 1,
+          "material": "ceramic",
+          "has_crack": true,
+          "bbox_xyxy": [
+            190,
+            52,
+            392,
+            224
+          ],
+          "max_stroke_px": 3.37
+        },
+        {
+          "name": "train_0094",
+          "boxes": 0,
+          "material": "brushed_metal",
+          "has_crack": false
+        },
+        {
+          "name": "train_0095",
+          "boxes": 1,
+          "material": "concrete",
+          "has_crack": true,
+          "bbox_xyxy": [
+            348,
+            50,
+            460,
+            356
+          ],
+          "max_stroke_px": 4.02
+        },
+        {
+          "name": "train_0096",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            394,
+            172,
+            528,
+            403
+          ],
+          "max_stroke_px": 4.37
+        },
+        {
+          "name": "train_0097",
+          "boxes": 0,
+          "material": "painted_metal",
+          "has_crack": false
+        },
+        {
+          "name": "train_0098",
+          "boxes": 1,
+          "material": "concrete",
+          "has_crack": true,
+          "bbox_xyxy": [
+            296,
+            406,
+            392,
+            565
+          ],
+          "max_stroke_px": 4.85
+        },
+        {
+          "name": "train_0099",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            208,
+            50,
+            434,
+            226
+          ],
+          "max_stroke_px": 4.6
+        },
+        {
+          "name": "train_0100",
+          "boxes": 1,
+          "material": "ceramic",
+          "has_crack": true,
+          "bbox_xyxy": [
+            272,
+            342,
+            452,
+            535
+          ],
+          "max_stroke_px": 4.4
+        },
+        {
+          "name": "train_0101",
+          "boxes": 0,
+          "material": "painted_metal",
+          "has_crack": false
+        },
+        {
+          "name": "train_0102",
+          "boxes": 1,
+          "material": "concrete",
+          "has_crack": true,
+          "bbox_xyxy": [
+            169,
+            113,
+            279,
+            313
+          ],
+          "max_stroke_px": 5.86
+        },
+        {
+          "name": "train_0103",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            200,
+            245,
+            332,
+            429
+          ],
+          "max_stroke_px": 5.81
+        },
+        {
+          "name": "train_0104",
+          "boxes": 1,
+          "material": "concrete",
+          "has_crack": true,
+          "bbox_xyxy": [
+            326,
+            59,
+            486,
+            335
+          ],
+          "max_stroke_px": 4.12
+        },
+        {
+          "name": "train_0105",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            390,
+            411,
+            559,
+            586
+          ],
+          "max_stroke_px": 3.26
+        },
+        {
+          "name": "train_0106",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            378,
+            395,
+            566,
+            570
+          ],
+          "max_stroke_px": 4.99
+        },
+        {
+          "name": "train_0107",
+          "boxes": 1,
+          "material": "ceramic",
+          "has_crack": true,
+          "bbox_xyxy": [
+            242,
+            400,
+            432,
+            579
+          ],
+          "max_stroke_px": 6.12
+        },
+        {
+          "name": "train_0108",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            394,
+            21,
+            557,
+            262
+          ],
+          "max_stroke_px": 4.7
+        },
+        {
+          "name": "train_0109",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            20,
+            234,
+            234,
+            306
+          ],
+          "max_stroke_px": 4.85
+        },
+        {
+          "name": "train_0110",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            275,
+            98,
+            524,
+            207
+          ],
+          "max_stroke_px": 3.8
+        },
+        {
+          "name": "train_0111",
+          "boxes": 0,
+          "material": "ceramic",
+          "has_crack": false
+        },
+        {
+          "name": "train_0112",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            309,
+            357,
+            403,
+            563
+          ],
+          "max_stroke_px": 3.24
+        },
+        {
+          "name": "train_0113",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            55,
+            72,
+            322,
+            232
+          ],
+          "max_stroke_px": 5.32
+        },
+        {
+          "name": "train_0114",
+          "boxes": 1,
+          "material": "dark_screen",
+          "has_crack": true,
+          "bbox_xyxy": [
+            161,
+            129,
+            312,
+            328
+          ],
+          "max_stroke_px": 5.47
+        },
+        {
+          "name": "train_0115",
+          "boxes": 1,
+          "material": "ceramic",
+          "has_crack": true,
+          "bbox_xyxy": [
+            225,
+            356,
+            333,
+            587
+          ],
+          "max_stroke_px": 3.88
+        },
+        {
+          "name": "train_0116",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            248,
+            243,
+            578,
+            332
+          ],
+          "max_stroke_px": 3.86
+        },
+        {
+          "name": "train_0117",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            24,
+            99,
+            208,
+            257
+          ],
+          "max_stroke_px": 6.14
+        },
+        {
+          "name": "train_0118",
+          "boxes": 1,
+          "material": "concrete",
+          "has_crack": true,
+          "bbox_xyxy": [
+            252,
+            157,
+            378,
+            426
+          ],
+          "max_stroke_px": 3.79
+        },
+        {
+          "name": "train_0119",
+          "boxes": 1,
+          "material": "dark_screen",
+          "has_crack": true,
+          "bbox_xyxy": [
+            236,
+            220,
+            379,
+            420
+          ],
+          "max_stroke_px": 4.11
+        },
+        {
+          "name": "train_0120",
+          "boxes": 1,
+          "material": "ceramic",
+          "has_crack": true,
+          "bbox_xyxy": [
+            363,
+            314,
+            587,
+            593
+          ],
+          "max_stroke_px": 5.61
+        },
+        {
+          "name": "train_0121",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            342,
+            272,
+            573,
+            506
+          ],
+          "max_stroke_px": 5.36
+        },
+        {
+          "name": "train_0122",
+          "boxes": 1,
+          "material": "concrete",
+          "has_crack": true,
+          "bbox_xyxy": [
+            239,
+            66,
+            337,
+            346
+          ],
+          "max_stroke_px": 5.1
+        },
+        {
+          "name": "train_0123",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            242,
+            283,
+            402,
+            583
+          ],
+          "max_stroke_px": 4.6
+        },
+        {
+          "name": "train_0124",
+          "boxes": 1,
+          "material": "dark_screen",
+          "has_crack": true,
+          "bbox_xyxy": [
+            47,
+            127,
+            254,
+            309
+          ],
+          "max_stroke_px": 3.76
+        },
+        {
+          "name": "train_0125",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            86,
+            312,
+            270,
+            432
+          ],
+          "max_stroke_px": 4.45
+        },
+        {
+          "name": "train_0126",
+          "boxes": 1,
+          "material": "concrete",
+          "has_crack": true,
+          "bbox_xyxy": [
+            32,
+            254,
+            323,
+            471
+          ],
+          "max_stroke_px": 3.56
+        },
+        {
+          "name": "train_0127",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            46,
+            148,
+            250,
+            274
+          ],
+          "max_stroke_px": 3.89
+        },
+        {
+          "name": "train_0128",
+          "boxes": 0,
+          "material": "brushed_metal",
+          "has_crack": false
+        },
+        {
+          "name": "train_0129",
+          "boxes": 1,
+          "material": "concrete",
+          "has_crack": true,
+          "bbox_xyxy": [
+            231,
+            317,
+            366,
+            461
+          ],
+          "max_stroke_px": 3.26
+        },
+        {
+          "name": "train_0130",
+          "boxes": 1,
+          "material": "ceramic",
+          "has_crack": true,
+          "bbox_xyxy": [
+            204,
+            382,
+            364,
+            552
+          ],
+          "max_stroke_px": 4.1
+        },
+        {
+          "name": "train_0131",
+          "boxes": 1,
+          "material": "concrete",
+          "has_crack": true,
+          "bbox_xyxy": [
+            84,
+            251,
+            225,
+            439
+          ],
+          "max_stroke_px": 4.56
+        },
+        {
+          "name": "train_0132",
+          "boxes": 1,
+          "material": "concrete",
+          "has_crack": true,
+          "bbox_xyxy": [
+            355,
+            236,
+            418,
+            561
+          ],
+          "max_stroke_px": 3.97
+        },
+        {
+          "name": "train_0133",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            79,
+            370,
+            359,
+            500
+          ],
+          "max_stroke_px": 3.76
+        },
+        {
+          "name": "train_0134",
+          "boxes": 1,
+          "material": "ceramic",
+          "has_crack": true,
+          "bbox_xyxy": [
+            168,
+            297,
+            388,
+            399
+          ],
+          "max_stroke_px": 5.47
+        },
+        {
+          "name": "train_0135",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            66,
+            235,
+            276,
+            483
+          ],
+          "max_stroke_px": 4.48
+        },
+        {
+          "name": "train_0136",
+          "boxes": 0,
+          "material": "painted_metal",
+          "has_crack": false
+        },
+        {
+          "name": "train_0137",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            237,
+            382,
+            347,
+            541
+          ],
+          "max_stroke_px": 5.95
+        },
+        {
+          "name": "train_0138",
+          "boxes": 1,
+          "material": "dark_screen",
+          "has_crack": true,
+          "bbox_xyxy": [
+            97,
+            132,
+            374,
+            299
+          ],
+          "max_stroke_px": 5.02
+        },
+        {
+          "name": "train_0139",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            196,
+            307,
+            240,
+            531
+          ],
+          "max_stroke_px": 4.38
+        },
+        {
+          "name": "train_0140",
+          "boxes": 1,
+          "material": "dark_screen",
+          "has_crack": true,
+          "bbox_xyxy": [
+            118,
+            218,
+            445,
+            383
+          ],
+          "max_stroke_px": 4.76
+        },
+        {
+          "name": "train_0141",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            133,
+            114,
+            256,
+            349
+          ],
+          "max_stroke_px": 5.06
+        },
+        {
+          "name": "train_0142",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            213,
+            266,
+            406,
+            457
+          ],
+          "max_stroke_px": 3.41
+        },
+        {
+          "name": "train_0143",
+          "boxes": 0,
+          "material": "ceramic",
+          "has_crack": false
+        },
+        {
+          "name": "train_0144",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            320,
+            409,
+            455,
+            558
+          ],
+          "max_stroke_px": 4.29
+        },
+        {
+          "name": "train_0145",
+          "boxes": 0,
+          "material": "painted_metal",
+          "has_crack": false
+        },
+        {
+          "name": "train_0146",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            180,
+            235,
+            414,
+            529
+          ],
+          "max_stroke_px": 5.77
+        },
+        {
+          "name": "train_0147",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            256,
+            52,
+            400,
+            310
+          ],
+          "max_stroke_px": 3.39
+        },
+        {
+          "name": "train_0148",
+          "boxes": 0,
+          "material": "ceramic",
+          "has_crack": false
+        },
+        {
+          "name": "train_0149",
+          "boxes": 1,
+          "material": "concrete",
+          "has_crack": true,
+          "bbox_xyxy": [
+            236,
+            72,
+            328,
+            325
+          ],
+          "max_stroke_px": 4.25
+        },
+        {
+          "name": "train_0150",
+          "boxes": 1,
+          "material": "concrete",
+          "has_crack": true,
+          "bbox_xyxy": [
+            239,
+            246,
+            498,
+            401
+          ],
+          "max_stroke_px": 5.06
+        },
+        {
+          "name": "train_0151",
+          "boxes": 1,
+          "material": "ceramic",
+          "has_crack": true,
+          "bbox_xyxy": [
+            220,
+            283,
+            508,
+            427
+          ],
+          "max_stroke_px": 4.29
+        },
+        {
+          "name": "train_0152",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            132,
+            20,
+            295,
+            208
+          ],
+          "max_stroke_px": 4.13
+        },
+        {
+          "name": "train_0153",
+          "boxes": 1,
+          "material": "dark_screen",
+          "has_crack": true,
+          "bbox_xyxy": [
+            90,
+            325,
+            487,
+            400
+          ],
+          "max_stroke_px": 4.77
+        },
+        {
+          "name": "train_0154",
+          "boxes": 0,
+          "material": "concrete",
+          "has_crack": false
+        },
+        {
+          "name": "train_0155",
+          "boxes": 0,
+          "material": "brushed_metal",
+          "has_crack": false
+        },
+        {
+          "name": "train_0156",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            99,
+            212,
+            415,
+            265
+          ],
+          "max_stroke_px": 5.49
+        },
+        {
+          "name": "train_0157",
+          "boxes": 1,
+          "material": "concrete",
+          "has_crack": true,
+          "bbox_xyxy": [
+            335,
+            85,
+            451,
+            316
+          ],
+          "max_stroke_px": 5.82
+        },
+        {
+          "name": "train_0158",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            219,
+            229,
+            452,
+            362
+          ],
+          "max_stroke_px": 4.8
+        },
+        {
+          "name": "train_0159",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            365,
+            381,
+            556,
+            511
+          ],
+          "max_stroke_px": 6.15
+        },
+        {
+          "name": "train_0160",
+          "boxes": 1,
+          "material": "ceramic",
+          "has_crack": true,
+          "bbox_xyxy": [
+            123,
+            341,
+            265,
+            468
+          ],
+          "max_stroke_px": 5.06
+        }
+      ]
+    },
+    "val": {
+      "count": 40,
+      "with_crack": 33,
+      "negative_images": 7,
+      "cracks": 33,
+      "seed": 202925,
+      "materials": {
+        "brushed_metal": 13,
+        "ceramic": 6,
+        "concrete": 6,
+        "dark_screen": 8,
+        "painted_metal": 7
+      },
+      "samples": [
+        {
+          "name": "val_0001",
+          "boxes": 0,
+          "material": "ceramic",
+          "has_crack": false
+        },
+        {
+          "name": "val_0002",
+          "boxes": 1,
+          "material": "ceramic",
+          "has_crack": true,
+          "bbox_xyxy": [
+            294,
+            61,
+            429,
+            265
+          ],
+          "max_stroke_px": 5.04
+        },
+        {
+          "name": "val_0003",
+          "boxes": 0,
+          "material": "painted_metal",
+          "has_crack": false
+        },
+        {
+          "name": "val_0004",
+          "boxes": 0,
+          "material": "dark_screen",
+          "has_crack": false
+        },
+        {
+          "name": "val_0005",
+          "boxes": 1,
+          "material": "ceramic",
+          "has_crack": true,
+          "bbox_xyxy": [
+            309,
+            63,
+            472,
+            258
+          ],
+          "max_stroke_px": 5.16
+        },
+        {
+          "name": "val_0006",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            394,
+            249,
+            560,
+            355
+          ],
+          "max_stroke_px": 5.77
+        },
+        {
+          "name": "val_0007",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            260,
+            301,
+            552,
+            402
+          ],
+          "max_stroke_px": 6.15
+        },
+        {
+          "name": "val_0008",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            61,
+            189,
+            348,
+            379
+          ],
+          "max_stroke_px": 3.62
+        },
+        {
+          "name": "val_0009",
+          "boxes": 1,
+          "material": "ceramic",
+          "has_crack": true,
+          "bbox_xyxy": [
+            378,
+            286,
+            600,
+            411
+          ],
+          "max_stroke_px": 3.73
+        },
+        {
+          "name": "val_0010",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            303,
+            381,
+            393,
+            568
+          ],
+          "max_stroke_px": 5.83
+        },
+        {
+          "name": "val_0011",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            207,
+            58,
+            348,
+            241
+          ],
+          "max_stroke_px": 3.55
+        },
+        {
+          "name": "val_0012",
+          "boxes": 0,
+          "material": "painted_metal",
+          "has_crack": false
+        },
+        {
+          "name": "val_0013",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            312,
+            376,
+            398,
+            568
+          ],
+          "max_stroke_px": 3.36
+        },
+        {
+          "name": "val_0014",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            229,
+            168,
+            511,
+            372
+          ],
+          "max_stroke_px": 5.06
+        },
+        {
+          "name": "val_0015",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            252,
+            278,
+            526,
+            384
+          ],
+          "max_stroke_px": 4.69
+        },
+        {
+          "name": "val_0016",
+          "boxes": 1,
+          "material": "dark_screen",
+          "has_crack": true,
+          "bbox_xyxy": [
+            295,
+            73,
+            367,
+            302
+          ],
+          "max_stroke_px": 6.0
+        },
+        {
+          "name": "val_0017",
+          "boxes": 1,
+          "material": "concrete",
+          "has_crack": true,
+          "bbox_xyxy": [
+            261,
+            342,
+            467,
+            423
+          ],
+          "max_stroke_px": 5.85
+        },
+        {
+          "name": "val_0018",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            53,
+            288,
+            220,
+            493
+          ],
+          "max_stroke_px": 5.74
+        },
+        {
+          "name": "val_0019",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            120,
+            74,
+            312,
+            242
+          ],
+          "max_stroke_px": 3.59
+        },
+        {
+          "name": "val_0020",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            68,
+            280,
+            300,
+            371
+          ],
+          "max_stroke_px": 5.25
+        },
+        {
+          "name": "val_0021",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            63,
+            348,
+            365,
+            480
+          ],
+          "max_stroke_px": 5.7
+        },
+        {
+          "name": "val_0022",
+          "boxes": 1,
+          "material": "dark_screen",
+          "has_crack": true,
+          "bbox_xyxy": [
+            419,
+            301,
+            517,
+            619
+          ],
+          "max_stroke_px": 3.33
+        },
+        {
+          "name": "val_0023",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            27,
+            204,
+            224,
+            378
+          ],
+          "max_stroke_px": 4.21
+        },
+        {
+          "name": "val_0024",
+          "boxes": 1,
+          "material": "dark_screen",
+          "has_crack": true,
+          "bbox_xyxy": [
+            332,
+            354,
+            433,
+            563
+          ],
+          "max_stroke_px": 5.77
+        },
+        {
+          "name": "val_0025",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            430,
+            21,
+            590,
+            227
+          ],
+          "max_stroke_px": 3.21
+        },
+        {
+          "name": "val_0026",
+          "boxes": 1,
+          "material": "concrete",
+          "has_crack": true,
+          "bbox_xyxy": [
+            284,
+            259,
+            583,
+            405
+          ],
+          "max_stroke_px": 3.74
+        },
+        {
+          "name": "val_0027",
+          "boxes": 1,
+          "material": "concrete",
+          "has_crack": true,
+          "bbox_xyxy": [
+            217,
+            224,
+            408,
+            473
+          ],
+          "max_stroke_px": 6.0
+        },
+        {
+          "name": "val_0028",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            327,
+            189,
+            553,
+            342
+          ],
+          "max_stroke_px": 5.88
+        },
+        {
+          "name": "val_0029",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            295,
+            33,
+            436,
+            255
+          ],
+          "max_stroke_px": 3.21
+        },
+        {
+          "name": "val_0030",
+          "boxes": 1,
+          "material": "concrete",
+          "has_crack": true,
+          "bbox_xyxy": [
+            120,
+            20,
+            253,
+            238
+          ],
+          "max_stroke_px": 4.57
+        },
+        {
+          "name": "val_0031",
+          "boxes": 1,
+          "material": "concrete",
+          "has_crack": true,
+          "bbox_xyxy": [
+            411,
+            38,
+            586,
+            324
+          ],
+          "max_stroke_px": 3.86
+        },
+        {
+          "name": "val_0032",
+          "boxes": 1,
+          "material": "dark_screen",
+          "has_crack": true,
+          "bbox_xyxy": [
+            81,
+            115,
+            261,
+            226
+          ],
+          "max_stroke_px": 4.19
+        },
+        {
+          "name": "val_0033",
+          "boxes": 0,
+          "material": "dark_screen",
+          "has_crack": false
+        },
+        {
+          "name": "val_0034",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            89,
+            133,
+            317,
+            268
+          ],
+          "max_stroke_px": 5.69
+        },
+        {
+          "name": "val_0035",
+          "boxes": 1,
+          "material": "concrete",
+          "has_crack": true,
+          "bbox_xyxy": [
+            95,
+            197,
+            354,
+            305
+          ],
+          "max_stroke_px": 3.72
+        },
+        {
+          "name": "val_0036",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            97,
+            417,
+            302,
+            588
+          ],
+          "max_stroke_px": 4.63
+        },
+        {
+          "name": "val_0037",
+          "boxes": 1,
+          "material": "dark_screen",
+          "has_crack": true,
+          "bbox_xyxy": [
+            381,
+            297,
+            562,
+            400
+          ],
+          "max_stroke_px": 4.12
+        },
+        {
+          "name": "val_0038",
+          "boxes": 0,
+          "material": "dark_screen",
+          "has_crack": false
+        },
+        {
+          "name": "val_0039",
+          "boxes": 0,
+          "material": "ceramic",
+          "has_crack": false
+        },
+        {
+          "name": "val_0040",
+          "boxes": 1,
+          "material": "ceramic",
+          "has_crack": true,
+          "bbox_xyxy": [
+            175,
+            401,
+            325,
+            603
+          ],
+          "max_stroke_px": 5.38
+        }
+      ]
+    },
+    "test": {
+      "count": 40,
+      "with_crack": 35,
+      "negative_images": 5,
+      "cracks": 35,
+      "seed": 203051,
+      "materials": {
+        "brushed_metal": 8,
+        "ceramic": 12,
+        "concrete": 11,
+        "dark_screen": 4,
+        "painted_metal": 5
+      },
+      "samples": [
+        {
+          "name": "test_0001",
+          "boxes": 1,
+          "material": "ceramic",
+          "has_crack": true,
+          "bbox_xyxy": [
+            302,
+            84,
+            374,
+            220
+          ],
+          "max_stroke_px": 3.64
+        },
+        {
+          "name": "test_0002",
+          "boxes": 1,
+          "material": "ceramic",
+          "has_crack": true,
+          "bbox_xyxy": [
+            260,
+            290,
+            614,
+            431
+          ],
+          "max_stroke_px": 4.57
+        },
+        {
+          "name": "test_0003",
+          "boxes": 1,
+          "material": "dark_screen",
+          "has_crack": true,
+          "bbox_xyxy": [
+            347,
+            57,
+            521,
+            394
+          ],
+          "max_stroke_px": 3.29
+        },
+        {
+          "name": "test_0004",
+          "boxes": 1,
+          "material": "concrete",
+          "has_crack": true,
+          "bbox_xyxy": [
+            147,
+            239,
+            385,
+            517
+          ],
+          "max_stroke_px": 4.48
+        },
+        {
+          "name": "test_0005",
+          "boxes": 1,
+          "material": "dark_screen",
+          "has_crack": true,
+          "bbox_xyxy": [
+            405,
+            200,
+            478,
+            425
+          ],
+          "max_stroke_px": 3.54
+        },
+        {
+          "name": "test_0006",
+          "boxes": 1,
+          "material": "ceramic",
+          "has_crack": true,
+          "bbox_xyxy": [
+            304,
+            207,
+            572,
+            445
+          ],
+          "max_stroke_px": 5.31
+        },
+        {
+          "name": "test_0007",
+          "boxes": 1,
+          "material": "ceramic",
+          "has_crack": true,
+          "bbox_xyxy": [
+            394,
+            151,
+            583,
+            319
+          ],
+          "max_stroke_px": 4.4
+        },
+        {
+          "name": "test_0008",
+          "boxes": 1,
+          "material": "dark_screen",
+          "has_crack": true,
+          "bbox_xyxy": [
+            289,
+            20,
+            463,
+            300
+          ],
+          "max_stroke_px": 4.78
+        },
+        {
+          "name": "test_0009",
+          "boxes": 1,
+          "material": "ceramic",
+          "has_crack": true,
+          "bbox_xyxy": [
+            107,
+            260,
+            316,
+            430
+          ],
+          "max_stroke_px": 4.72
+        },
+        {
+          "name": "test_0010",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            243,
+            383,
+            574,
+            477
+          ],
+          "max_stroke_px": 5.83
+        },
+        {
+          "name": "test_0011",
+          "boxes": 1,
+          "material": "ceramic",
+          "has_crack": true,
+          "bbox_xyxy": [
+            109,
+            305,
+            295,
+            422
+          ],
+          "max_stroke_px": 4.66
+        },
+        {
+          "name": "test_0012",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            328,
+            203,
+            406,
+            370
+          ],
+          "max_stroke_px": 6.03
+        },
+        {
+          "name": "test_0013",
+          "boxes": 1,
+          "material": "ceramic",
+          "has_crack": true,
+          "bbox_xyxy": [
+            371,
+            196,
+            529,
+            313
+          ],
+          "max_stroke_px": 4.81
+        },
+        {
+          "name": "test_0014",
+          "boxes": 1,
+          "material": "concrete",
+          "has_crack": true,
+          "bbox_xyxy": [
+            120,
+            110,
+            422,
+            425
+          ],
+          "max_stroke_px": 4.42
+        },
+        {
+          "name": "test_0015",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            287,
+            374,
+            486,
+            610
+          ],
+          "max_stroke_px": 4.83
+        },
+        {
+          "name": "test_0016",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            181,
+            51,
+            339,
+            340
+          ],
+          "max_stroke_px": 3.2
+        },
+        {
+          "name": "test_0017",
+          "boxes": 0,
+          "material": "concrete",
+          "has_crack": false
+        },
+        {
+          "name": "test_0018",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            236,
+            129,
+            430,
+            320
+          ],
+          "max_stroke_px": 5.36
+        },
+        {
+          "name": "test_0019",
+          "boxes": 1,
+          "material": "dark_screen",
+          "has_crack": true,
+          "bbox_xyxy": [
+            398,
+            291,
+            552,
+            441
+          ],
+          "max_stroke_px": 5.53
+        },
+        {
+          "name": "test_0020",
+          "boxes": 1,
+          "material": "concrete",
+          "has_crack": true,
+          "bbox_xyxy": [
+            432,
+            218,
+            589,
+            434
+          ],
+          "max_stroke_px": 5.1
+        },
+        {
+          "name": "test_0021",
+          "boxes": 1,
+          "material": "concrete",
+          "has_crack": true,
+          "bbox_xyxy": [
+            403,
+            316,
+            561,
+            414
+          ],
+          "max_stroke_px": 3.72
+        },
+        {
+          "name": "test_0022",
+          "boxes": 0,
+          "material": "concrete",
+          "has_crack": false
+        },
+        {
+          "name": "test_0023",
+          "boxes": 1,
+          "material": "ceramic",
+          "has_crack": true,
+          "bbox_xyxy": [
+            322,
+            396,
+            431,
+            620
+          ],
+          "max_stroke_px": 4.42
+        },
+        {
+          "name": "test_0024",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            391,
+            296,
+            584,
+            438
+          ],
+          "max_stroke_px": 5.28
+        },
+        {
+          "name": "test_0025",
+          "boxes": 1,
+          "material": "concrete",
+          "has_crack": true,
+          "bbox_xyxy": [
+            195,
+            38,
+            336,
+            206
+          ],
+          "max_stroke_px": 3.82
+        },
+        {
+          "name": "test_0026",
+          "boxes": 1,
+          "material": "concrete",
+          "has_crack": true,
+          "bbox_xyxy": [
+            293,
+            306,
+            538,
+            351
+          ],
+          "max_stroke_px": 4.09
+        },
+        {
+          "name": "test_0027",
+          "boxes": 1,
+          "material": "ceramic",
+          "has_crack": true,
+          "bbox_xyxy": [
+            366,
+            52,
+            474,
+            328
+          ],
+          "max_stroke_px": 4.37
+        },
+        {
+          "name": "test_0028",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            24,
+            168,
+            272,
+            368
+          ],
+          "max_stroke_px": 5.36
+        },
+        {
+          "name": "test_0029",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            239,
+            319,
+            287,
+            530
+          ],
+          "max_stroke_px": 3.82
+        },
+        {
+          "name": "test_0030",
+          "boxes": 1,
+          "material": "concrete",
+          "has_crack": true,
+          "bbox_xyxy": [
+            226,
+            147,
+            409,
+            415
+          ],
+          "max_stroke_px": 5.13
+        },
+        {
+          "name": "test_0031",
+          "boxes": 0,
+          "material": "painted_metal",
+          "has_crack": false
+        },
+        {
+          "name": "test_0032",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            73,
+            188,
+            300,
+            246
+          ],
+          "max_stroke_px": 5.55
+        },
+        {
+          "name": "test_0033",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            350,
+            53,
+            520,
+            227
+          ],
+          "max_stroke_px": 3.89
+        },
+        {
+          "name": "test_0034",
+          "boxes": 1,
+          "material": "ceramic",
+          "has_crack": true,
+          "bbox_xyxy": [
+            374,
+            285,
+            579,
+            373
+          ],
+          "max_stroke_px": 4.09
+        },
+        {
+          "name": "test_0035",
+          "boxes": 1,
+          "material": "concrete",
+          "has_crack": true,
+          "bbox_xyxy": [
+            278,
+            235,
+            377,
+            413
+          ],
+          "max_stroke_px": 5.43
+        },
+        {
+          "name": "test_0036",
+          "boxes": 1,
+          "material": "ceramic",
+          "has_crack": true,
+          "bbox_xyxy": [
+            395,
+            225,
+            620,
+            557
+          ],
+          "max_stroke_px": 3.9
+        },
+        {
+          "name": "test_0037",
+          "boxes": 1,
+          "material": "painted_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            355,
+            154,
+            550,
+            264
+          ],
+          "max_stroke_px": 5.14
+        },
+        {
+          "name": "test_0038",
+          "boxes": 0,
+          "material": "ceramic",
+          "has_crack": false
+        },
+        {
+          "name": "test_0039",
+          "boxes": 0,
+          "material": "concrete",
+          "has_crack": false
+        },
+        {
+          "name": "test_0040",
+          "boxes": 1,
+          "material": "brushed_metal",
+          "has_crack": true,
+          "bbox_xyxy": [
+            212,
+            228,
+            503,
+            442
+          ],
+          "max_stroke_px": 4.78
+        }
+      ]
+    }
+  },
+  "total": 240,
+  "total_cracks": 207
+}

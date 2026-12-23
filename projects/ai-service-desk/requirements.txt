@@ -1,0 +1,6 @@
+# 后端仅依赖 Flask（其余为 Python 标准库与 SQLite）。
+# 本机已验证：Python 3.10.11 + Flask 3.1.0，运行时位于工作区根目录 .venv。
+Flask>=3.0,<4
+
+# 可选：若要启用在线大模型，不需要额外 SDK；项目用标准库 urllib 调用
+# OpenAI 兼容的 /chat/completions。DeepSeek、Qwen、Ollama 的配置见 .env.example。

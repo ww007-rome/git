@@ -1,0 +1,37 @@
+# Python / local environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+
+# Secrets / local configuration
+.env
+.env.*
+!.env.example
+
+# Runtime data and caches
+*.sqlite3
+*.sqlite3-*
+*.cache
+.ultralytics/
+.matplotlib/
+.torch-cache/
+artifacts/runs/
+artifacts/predictions/
+artifacts/*.log
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local resume / personal deliverables (keep out of public repo)
+*.docx
+*.pdf
+backups/
+deliverables/
+面试速记_零基础.md

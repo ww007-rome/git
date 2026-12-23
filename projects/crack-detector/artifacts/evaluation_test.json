@@ -1,0 +1,65 @@
+{
+  "evaluated_at": "2026-12-22T18:42:14+08:00",
+  "synthetic_only": true,
+  "notice": "合成数据流程验证指标，不代表真实工业现场、公开基准或生产泛化性能。",
+  "weights": "projects/crack-detector/weights/crack_yolo12n_best.pt",
+  "weights_name": "crack_yolo12n_best.pt",
+  "weights_mb": 5.22,
+  "dataset": "projects/crack-detector/data/crack_yolo",
+  "split": "test",
+  "dataset_stats": {
+    "count": 40,
+    "with_crack": 35,
+    "negative_images": 5,
+    "cracks": 35,
+    "materials": {
+      "brushed_metal": 8,
+      "ceramic": 12,
+      "concrete": 11,
+      "dark_screen": 4,
+      "painted_metal": 5
+    }
+  },
+  "imgsz": 320,
+  "conf_for_map": 0.001,
+  "iou_for_map": 0.7,
+  "metrics": {
+    "map50": 0.995,
+    "map75": 0.995,
+    "map50_95": 0.934028,
+    "fitness": 0.934028
+  },
+  "operating_point": {
+    "confidence_threshold": 0.25,
+    "iou_threshold": 0.7,
+    "precision": 1.0,
+    "recall": 0.971429,
+    "f1": 0.985507,
+    "map50": 0.9855,
+    "map50_95": 0.940627,
+    "note": "conf=0.25 工作点的 Precision/Recall；实际阈值可按业务漏检/误报成本调整。"
+  },
+  "per_class": [
+    {
+      "class_id": 0,
+      "class_name": "crack",
+      "precision": 1.0,
+      "recall": 0.999174,
+      "map50": 0.995,
+      "map50_95": 0.934028
+    }
+  ],
+  "speed_ms_per_image": {
+    "preprocess": 0.22,
+    "inference": 17.973,
+    "loss": 0.0,
+    "postprocess": 0.317
+  },
+  "environment": {
+    "python": "3.10.11",
+    "torch": "2.8.0+cpu",
+    "ultralytics": "8.3.202",
+    "device": "cpu"
+  },
+  "results_dir": "generated locally by evaluate.py (not committed)"
+}

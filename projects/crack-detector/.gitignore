@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ultralytics/
+.matplotlib/
+.torch-cache/
+artifacts/runs/
+artifacts/predictions/
+artifacts/*.log
+*.cache
+.env

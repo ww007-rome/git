@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="企服台：可本地运行的企业 IT 服务台智能助手，支持 RAG 制度问答、多轮报修、工单查询与人工交接。">
+  <title>企服台 · 企业 IT 服务台智能助手</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body data-version="{{ version }}">
+  <svg class="svg-sprite" aria-hidden="true" focusable="false" width="0" height="0">
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15z"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></symbol>
+    <symbol id="i-ticket" viewBox="0 0 24 24"><path d="M3 9V6a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v3a3 3 0 0 0 0 6v3a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-3a3 3 0 0 0 0-6z"/><path d="M13 5v3M13 11v2M13 16v3"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M3 12h4l3-8 4 16 3-8h4"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M8 7h8M8 11h6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4L22 2z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
+    <symbol id="i-key" viewBox="0 0 24 24"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m11 12 9-9M15 8l3 3M18 5l2 2"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 6v5h-5"/><path d="M4 18v-5h5"/><path d="M6.1 9a7 7 0 0 1 11.4-2.6L20 11M4 13l2.5 4.6A7 7 0 0 0 17.9 15"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="m12 3 1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/><path d="m19 15 .7 2.3L22 18l-2.3.7L19 21l-.7-2.3L16 18l2.3-.7L19 15z"/></symbol>
+  </svg>
+
+  <div class="app-shell" id="app">
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <aside class="sidebar" id="sidebar" aria-label="主导航">
+      <div class="brand">
+        <div class="brand-mark"><svg><use href="#i-spark"></use></svg></div>
+        <div class="brand-text"><strong>企服台</strong><span>IT SERVICE DESK</span></div>
+      </div>
+
+      <button type="button" class="new-chat-btn" id="newChatBtn">
+        <svg><use href="#i-plus"></use></svg>
+        <span>发起新对话</span>
+        <span class="new-chat-shortcut">N</span>
+      </button>
+
+      <nav class="nav">
+        <p class="nav-label">工作台</p>
+        <button type="button" class="nav-item active" data-view="chat">
+          <svg><use href="#i-chat"></use></svg><span>智能接待</span><span class="nav-pulse"></span>
+        </button>
+        <button type="button" class="nav-item" data-view="tickets">
+          <svg><use href="#i-ticket"></use></svg><span>工单中心</span><span class="nav-badge" id="ticketBadge">0</span>
+        </button>
+        <button type="button" class="nav-item" data-view="handoffs">
+          <svg><use href="#i-users"></use></svg><span>人工队列</span><span class="nav-badge nav-badge-warn" id="handoffBadge">0</span>
+        </button>
+        <button type="button" class="nav-item" data-view="logs">
+          <svg><use href="#i-activity"></use></svg><span>运行日志</span><span class="nav-badge nav-badge-soft" id="logBadge">0</span>
+        </button>
+        <p class="nav-label nav-label-second">知识与规则</p>
+        <button type="button" class="nav-item" data-view="knowledge">
+          <svg><use href="#i-book"></use></svg><span>知识库</span><span class="nav-dots">•••</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="model-card">
+          <div class="model-status-icon"><svg><use href="#i-sparkles"></use></svg></div>
+          <div class="model-info">
+            <strong id="modeLabel">离线演示</strong>
+            <span id="kbMeta">知识库连接中…</span>
+          </div>
+          <span class="status-led" title="服务运行中"></span>
+        </div>
+        <div class="sidebar-footnote">
+          <span>本地运行 · 数据不出本机</span>
+          <span id="versionLabel">v{{ version }}</span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="打开导航">
+          <svg><use href="#i-menu"></use></svg>
+        </button>
+        <div class="topbar-title">
+          <h1 id="viewTitle">智能接待</h1>
+          <p id="viewSubtitle">IT 问题，一次说清；每一步都有依据。</p>
+        </div>
+        <div class="topbar-actions">
+          <span class="local-pill"><span class="local-dot"></span>本地运行</span>
+          <span class="date-pill" id="dateLabel"></span>
+          <div class="top-avatar" title="当前用户：演示账号">YP</div>
+        </div>
+      </header>
+
+      <section class="view active" id="chatView" aria-label="智能接待">
+        <div class="chat-layout">
+          <div class="chat-panel">
+            <div class="conversation-bar">
+              <div class="bot-avatar small"><svg><use href="#i-spark"></use></svg></div>
+              <div class="conversation-title">
+                <strong>企服台智能助手</strong>
+                <span><i class="online-dot"></i>在线 · 知识库已连接</span>
+              </div>
+              <div class="conversation-right">
+                <span class="trace-pill"><svg><use href="#i-activity"></use></svg><span id="traceCount">新会话</span></span>
+              </div>
+            </div>
+
+            <div class="message-list" id="messageList" aria-live="polite" aria-label="对话消息"></div>
+
+            <div class="composer-area">
+              <div class="composer-box" id="composerBox">
+                <textarea id="composer" rows="1" maxlength="2000" placeholder="描述你的 IT 问题，例如：公司制度规定密码多久需要更换？" aria-label="输入消息"></textarea>
+                <button type="button" class="send-btn" id="sendBtn" aria-label="发送消息"><svg><use href="#i-send"></use></svg></button>
+              </div>
+              <div class="composer-hint">
+                <span><kbd>Enter</kbd> 发送 <span class="hint-sep">·</span> <kbd>Shift</kbd> + <kbd>Enter</kbd> 换行</span>
+                <span class="privacy-hint"><svg><use href="#i-lock"></use></svg>请勿输入真实密码、验证码或敏感资料</span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="context-panel" aria-label="服务轨迹">
+            <div class="context-head">
+              <span>服务轨迹</span>
+              <span class="live-label"><i></i>实时同步</span>
+            </div>
+            <div class="context-card intent-card">
+              <div class="card-title"><span>当前意图</span><span class="tag tag-neutral" id="intentBadge">等待提问</span></div>
+              <div class="confidence-head"><span>置信度</span><strong id="confidenceValue">—</strong></div>
+              <div class="confidence-track"><span id="confidenceBar"></span></div>
+              <div class="kv-row"><span>执行路径</span><span class="route-value" id="routeValue">—</span></div>
+            </div>
+            <div class="context-card" id="slotsCard">
+              <div class="card-title"><span>报修信息</span><span class="mini-count" id="slotsCount">0 / 6</span></div>
+              <div class="slot-list" id="slotList"></div>
+            </div>
+            <div class="context-card" id="sourcesCard">
+              <div class="card-title"><span>知识引用</span><span class="mini-count">可溯源</span></div>
+              <div class="source-list" id="sourceList"></div>
+            </div>
+            <div class="trust-card">
+              <div class="trust-icon"><svg><use href="#i-shield"></use></svg></div>
+              <div><strong>带着依据回答</strong><p>制度问答附原文来源；写操作先确认，敏感信息先脱敏。</p></div>
+            </div>
+            <div class="context-foot">
+              <span id="sessionId">会话 —</span>
+              <button type="button" class="text-btn" id="copySessionBtn"><svg><use href="#i-copy"></use></svg>复制</button>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="view" id="ticketsView" aria-label="工单中心">
+        <div class="view-scroll">
+          <div class="section-head">
+            <div><h2>工单池</h2><p>对话里确认创建的工单会实时出现在这里，可模拟服务台推进处理状态。</p></div>
+            <button type="button" class="ghost-btn" data-refresh="tickets"><svg><use href="#i-refresh"></use></svg>刷新</button>
+          </div>
+          <div class="stats-grid" id="ticketStats"></div>
+          <div class="panel table-panel"><div id="ticketList" class="loading-block">正在加载工单…</div></div>
+        </div>
+      </section>
+
+      <section class="view" id="handoffsView" aria-label="人工队列">
+        <div class="view-scroll">
+          <div class="section-head">
+            <div><h2>人工协作</h2><p>投诉、主动转人工、连续三轮未解决会自动生成结构化移交摘要。</p></div>
+            <button type="button" class="ghost-btn" data-refresh="handoffs"><svg><use href="#i-refresh"></use></svg>刷新</button>
+          </div>
+          <div class="stats-grid" id="handoffStats"></div>
+          <div class="handoff-list" id="handoffList"><div class="empty-state">正在加载人工队列…</div></div>
+        </div>
+      </section>
+
+      <section class="view" id="logsView" aria-label="运行日志">
+        <div class="view-scroll">
+          <div class="section-head">
+            <div><h2>可追溯的运行记录</h2><p>每次请求都会记录意图、路由、置信度、引用与耗时；这些指标来自真实交互。</p></div>
+            <button type="button" class="ghost-btn" data-refresh="logs"><svg><use href="#i-refresh"></use></svg>刷新</button>
+          </div>
+          <div class="stats-grid stats-grid-four" id="logMetrics"></div>
+          <div class="panel table-panel"><div id="logList" class="loading-block">正在加载运行日志…</div></div>
+        </div>
+      </section>
+
+      <section class="view" id="knowledgeView" aria-label="知识库">
+        <div class="view-scroll">
+          <div class="section-head">
+            <div><h2>制度与运维知识库</h2><p>演示知识库为虚构示例。文档按小节切块，经 BM25 召回后再生成带引用的回答。</p></div>
+            <button type="button" class="ghost-btn" data-refresh="knowledge"><svg><use href="#i-refresh"></use></svg>刷新</button>
+          </div>
+          <div class="kb-hero" id="kbHighlights"></div>
+          <div class="kb-grid" id="kbList"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="{{ url_for('static', filename='app.js') }}" defer></script>
+</body>
+</html>
